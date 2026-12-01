@@ -2,7 +2,7 @@
   <img src="https://i.postimg.cc/dVcYsRcb/In-Shot-20261127-055822917.png" width="100%"> 
 
 <div align="center">
-  <a href="sp link">
+  <a href="https://bannysupermann.straw.page/">
     <img src="https://i.postimg.cc/CMDg8f1k/In-Shot-20261127-040259672.png" width="190">
   </a>
   <a href="https://supermanbanny.atabook.org/">
