@@ -17,6 +17,20 @@
 </div>
 
 
+
+<p align="center">
+  <a href="https://bannysupermann.straw.page">
+    <img src="https://img.shields.io/badge/Strawpage-002EFE?style=for-the-badge&labelColor=889FC1&logoColor=FFFFFF" />
+  </a>
+  <a href="https://bannysupermanbyidniptinfos.straw.page">
+    <img src="https://img.shields.io/badge/Infos-889FC1?style=for-the-badge&labelColor=002EFE&logoColor=FFFFFF" />
+  </a>
+  <a href="https://supermanbanny.atabook.org/">
+    <img src="https://img.shields.io/badge/Atabook-002EFE?style=for-the-badge&labelColor=889FC1&logoColor=FFFFFF" />
+  </a>
+</p>
+
+
 <div align="center">
 <img src="https://img.shields.io/badge/𝐻𝑒𝑑𝑔𝑒ℎ𝑜𝑔𝑠-27K-002EFE?labelColor=889FC1">
 </a>
