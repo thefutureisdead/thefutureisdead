@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://i.postimg.cc/X7CWFtNT/In-Shot-20261216-021815099.png" width="300" align="left">
+  <img src="https://i.postimg.cc/X7CWFtNT/In-Shot-20261216-021815099.png" width="400" align="left">
 
   <details>
     <summary><b> #𝑹𝒆𝒂𝒅 / 𝒊𝒏𝒇𝒐𝒔 </b></summary>
