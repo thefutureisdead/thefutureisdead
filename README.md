@@ -9,8 +9,8 @@
 <p align="center">$\color{#889FC1}{\textsf{𝑪+𝑯𝑭𝒓𝒆𝒆𝒍𝒚}}$ $\color{#002EFE}{\textsf{𝑰𝒏𝒕𝑭𝒓𝒆𝒆𝒍𝒚}}$ $\color{#FFFFFF}{\textsf{𝑾2𝒊 𝒊𝒇 𝒐𝒇𝒇𝒕/𝒂𝒇𝒌}}$
 <p align="center">$\color{#889FC1}{\textsf{𝑴𝒖𝒍𝒕𝒊𝒔𝒉𝒊𝒑𝒑𝒆𝒓 }}$ $\color{#002EFE}{\textsf{/}}$ $\color{#FFFFFF}{\textsf{𝑴𝒖𝒍𝒕𝒊𝒇𝒂𝒏𝒅𝒐𝒎}}$
 <p align="center">$\color{#889FC1}{\textsf{𝑺𝒉𝒚 /}}$ $\color{#002EFE}{\textsf{𝑵𝒆𝒗𝒆𝒓 𝒊𝒏𝒕}}$ $\color{#FFFFFF}{\textsf{𝒇𝒊𝒓𝒔𝒕}}$
-<p align="center">$\color{#889FC1}{\textsf{𝒂𝒍𝒘𝒂𝒚𝒔 𝒄+𝒉}}$ $\color{#002EFE}{\textsf{𝒂𝒏𝒚1 𝒄𝒂𝒏 𝒔𝒊𝒕}}$ $\color{#FFFFFF}{\textsf{𝒘𝒊𝒕𝒉 𝒎𝒆 𝒆𝒗𝒆𝒏}}$ $\color{#889FC1}{\textsf{𝒊𝒇 𝒎𝒚 𝒇𝒓𝒊𝒆𝒏𝒅𝒔}}$ $\color{#002EFE}{\textsf{𝒂𝒓𝒆}}$ $\color{#FFFFFF}{\textsf{𝒂𝒓𝒐𝒖𝒏𝒅!}}$ $\color{#889FC1}{\textsf{𝑼𝑵𝑳𝑬𝑺𝑺 𝒕𝒉𝒆𝒓𝒆'𝒔}}$ $\color{#627CEB}{\textsf{𝑫𝒏𝒊𝒖𝒇/𝒊𝒅}}$ $\color{#3851DF}{\textsf{𝒐𝒏 𝒎𝒆}}$
-<p align="center">$\color{#48BAF6}{\textsf{𝒄𝒉𝒆𝒄𝒌 𝒕𝒉𝒆 𝒊𝒏𝒇𝒐𝒔}}$ $\color{#627CEB}{\textsf{𝒃𝒆𝒍𝒐𝒘}}$ $\color{#3851DF}{\textsf{𝒇𝒐𝒓 𝒎𝒐𝒓𝒆!}}$
+<p align="center">$\color{#889FC1}{\textsf{𝒂𝒍𝒘𝒂𝒚𝒔 𝒄+𝒉}}$ $\color{#002EFE}{\textsf{𝒂𝒏𝒚1 𝒄𝒂𝒏 𝒔𝒊𝒕}}$ $\color{#FFFFFF}{\textsf{𝒘𝒊𝒕𝒉 𝒎𝒆 𝒆𝒗𝒆𝒏}}$ $\color{#889FC1}{\textsf{𝒊𝒇 𝒎𝒚 𝒇𝒓𝒊𝒆𝒏𝒅𝒔}}$ $\color{#002EFE}{\textsf{𝒂𝒓𝒆}}$ $\color{#FFFFFF}{\textsf{𝒂𝒓𝒐𝒖𝒏𝒅!}}$ $\color{#889FC1}{\textsf{𝑼𝑵𝑳𝑬𝑺𝑺 𝒕𝒉𝒆𝒓𝒆'𝒔}}$ $\color{#002EFE}{\textsf{𝑫𝒏𝒊𝒖𝒇/𝒊𝒅}}$ $\color{#FFFFFF}{\textsf{𝒐𝒏 𝒎𝒆}}$
+<p align="center">$\color{#889FC1}{\textsf{𝒄𝒉𝒆𝒄𝒌 𝒕𝒉𝒆 𝒊𝒏𝒇𝒐𝒔}}$ $\color{#002EFE}{\textsf{𝒃𝒆𝒍𝒐𝒘}}$ $\color{#FFFFFF}{\textsf{𝒇𝒐𝒓 𝒎𝒐𝒓𝒆!}}$
 
 
   </details>
