@@ -4,7 +4,6 @@
 
 
 <p align="center">$\color{#D2F417}{\textsf{𝒂𝒍𝒘𝒂𝒚𝒔 𝒄+𝒉}}$ $\color{#110664}{\textsf{𝒂𝒏𝒚1 𝒄𝒂𝒏 𝒔𝒊𝒕}}$ $\color{#2B07EE}{\textsf{𝒘𝒊𝒕𝒉 𝒎𝒆 𝒆𝒗𝒆𝒏}}$ $\color{#D2F417}{\textsf{𝒊𝒇 𝒎𝒚 𝒇𝒓𝒊𝒆𝒏𝒅𝒔}}$ $\color{#110664}{\textsf{𝒂𝒓𝒆}}$ $\color{#2B07EE}{\textsf{𝒂𝒓𝒐𝒖𝒏𝒅!}}$ $\color{#D2F417}{\textsf{𝑼𝑵𝑳𝑬𝑺𝑺 𝒕𝒉𝒆𝒓𝒆'𝒔}}$ $\color{#110664}{\textsf{𝑫𝒏𝒊𝒖𝒇/𝒊𝒅}}$ $\color{#2B07EE}{\textsf{𝒐𝒏 𝒎𝒆}}$
-<p align="center">$\color{#D2F417}{\textsf{𝒄𝒉𝒆𝒄𝒌 𝒕𝒉𝒆 𝒊𝒏𝒇𝒐𝒔}}$ $\color{#110664}{\textsf{𝒃𝒆𝒍𝒐𝒘}}$ $\color{#2B07EE}{\textsf{𝒇𝒐𝒓 𝒎𝒐𝒓𝒆!}$
 
 
 <div align="center">
