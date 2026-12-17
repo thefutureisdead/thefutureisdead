@@ -15,15 +15,15 @@
 
 <p align="center">
   <a href="https://supermanbanny.atabook.org/">
-    <img src="https://img.shields.io/badge/Atabook-002EFE?style=for-the-badge&labelColor=889FC1" />
+    <img src="https://img.shields.io/badge/Atabook-D2F417?style=for-the-badge&labelColor=889FC1" />
   </a>
   <br><br>
   <a href="https://wellcometobannysuperman.straw.page">
-    <img src="https://img.shields.io/badge/Strawpage-002EFE?style=for-the-badge&labelColor=889FC1" />
+    <img src="https://img.shields.io/badge/Strawpage-110664?style=for-the-badge&labelColor=889FC1" />
   </a>
   <br><br>
   <a href="https://bannysupermanbyidniptinfos.straw.page">
-    <img src="https://img.shields.io/badge/Infos-002EFE?style=for-the-badge&labelColor=889FC1" />
+    <img src="https://img.shields.io/badge/Infos-2B07EE?style=for-the-badge&labelColor=889FC1" />
   </a>
 </p>
 
